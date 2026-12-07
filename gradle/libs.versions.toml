@@ -27,8 +27,8 @@ coil = "2.7.0"
 # Kotlin 2.3 sources; 2.0.0-alpha.6 (Kotlin 2.4 compiler) is the newest
 # release and there is no stable 2.x yet. composeRulesDetekt 0.6.8 is the
 # release built against detekt 2.0.0-alpha.6; bump the two together.
-composeRulesDetekt = "0.6.8"
-detekt = "2.0.0-alpha.6"
+composeRulesDetekt = "0.6.10"
+detekt = "2.0.0-alpha.7"
 junit4 = "4.13.2"
 # JUnit 5 line; 6.x is a major migration
 junitJupiter = "5.14.4"
